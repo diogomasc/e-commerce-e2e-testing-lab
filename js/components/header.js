@@ -44,9 +44,7 @@ class HeaderComponent {
                         <span class="icon-close" style="display: none;">${icon('x')}</span>
                     </button>
 
-                    <a href="index.html" class="logo" data-testid="nav-logo" style="font-size: var(--font-size-xl); font-weight: bold; color: var(--color-primary); margin-right: auto; margin-left: var(--spacing-sm);">
-                        E2E Store
-                    </a>
+                    <a href="index.html" class="logo" data-testid="nav-logo" style="font-size: var(--font-size-xl); font-weight: bold; color: var(--color-primary); margin-right: auto; margin-left: var(--spacing-sm);">E2E Store</a>
 
                     <div class="header__search desktop-search">
                         <form id="global-search-form-desktop" class="search-form" data-testid="global-search-form" style="display: flex; width: 100%;">

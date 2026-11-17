@@ -38,9 +38,7 @@ class Modal {
                 <h3 class="modal-title">${title}</h3>
                 <button class="modal-close" data-testid="modal-close">&times;</button>
             </div>
-            <div class="modal-body" data-testid="modal-body">
-                ${body}
-            </div>
+            <div class="modal-body" data-testid="modal-body">${body}</div>
             <div class="modal-footer">
                 ${showCancel ? `<button class="btn btn--outline" id="modal-cancel-btn" data-testid="modal-cancel-btn">${cancelText}</button>` : ''}
                 <button class="btn btn--primary" id="modal-confirm-btn" data-testid="modal-confirm-btn">${confirmText}</button>

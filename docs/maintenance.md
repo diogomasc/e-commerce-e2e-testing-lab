@@ -23,6 +23,8 @@ Em `js/data/products.js`, `sizes` define as opções exibidas e `pricesBySize` d
 
 Os bugs intencionais fazem parte dos exercícios. A política de desconto, a exceção de estoque e as validações atuais de CPF e CEP devem permanecer até uma decisão explícita de alterar o exercício. Textos, rotas, `data-testid`, chaves de armazenamento e eventos também são contratos usados pelos testes E2E.
 
+Mantenha os textos de títulos, botões, rótulos e mensagens junto às tags de abertura e fechamento, tanto no HTML quanto nos templates JavaScript. Quebras de linha e indentação dentro desses elementos entram no `textContent` e fazem asserções exatas como `should('have.text', 'Meu Carrinho')` falharem. Os atributos podem ocupar várias linhas; preserve apenas os espaços necessários entre palavras e elementos inline.
+
 Evite mover regras de negócio para os templates ou corrigir falhas intencionais durante uma refatoração. Preserve também a ordem das validações: ela determina qual mensagem é apresentada.
 
 ## Verificação

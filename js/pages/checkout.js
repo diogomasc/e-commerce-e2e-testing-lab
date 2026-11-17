@@ -179,9 +179,7 @@ class CheckoutPage {
                         ${itemsList}
                     </ul>
                     <p><strong>Total:</strong> ${total}</p>
-                    <p><strong>Endereço de Entrega:</strong><br>
-                    ${checkoutData.address}, ${checkoutData.complement ? checkoutData.complement + ' - ' : ''}${checkoutData.city}/${checkoutData.state}<br>
-                    CEP: ${checkoutData.cep}</p>
+                    <p><strong>Endereço de Entrega:</strong><br>${checkoutData.address}, ${checkoutData.complement ? checkoutData.complement + ' - ' : ''}${checkoutData.city}/${checkoutData.state}<br>CEP: ${checkoutData.cep}</p>
                 `,
                 confirmText: 'Confirmar Compra',
                 cancelText: 'Revisar',

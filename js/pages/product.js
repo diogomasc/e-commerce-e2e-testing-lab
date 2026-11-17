@@ -45,15 +45,11 @@ class ProductPage {
         const images = getProductImages(product, selectedColor);
 
         const sizesHtml = product.sizes.map(size => `
-            <button type="button" class="btn ${size === selectedSize ? 'btn--primary' : 'btn--outline'} size-btn ${this.isUnavailable(size, selectedColor) ? 'variant-unavailable' : ''}" title="${this.isUnavailable(size, selectedColor) ? 'Tamanho indisponível nesta cor' : 'Selecionar tamanho'}" aria-pressed="${size === selectedSize}" data-size="${size}" data-testid="size-${size}">
-                ${size}
-            </button>
+            <button type="button" class="btn ${size === selectedSize ? 'btn--primary' : 'btn--outline'} size-btn ${this.isUnavailable(size, selectedColor) ? 'variant-unavailable' : ''}" title="${this.isUnavailable(size, selectedColor) ? 'Tamanho indisponível nesta cor' : 'Selecionar tamanho'}" aria-pressed="${size === selectedSize}" data-size="${size}" data-testid="size-${size}">${size}</button>
         `).join('');
 
         const colorsHtml = product.colors.map(color => `
-            <button type="button" class="btn ${color === selectedColor ? 'btn--primary' : 'btn--outline'} color-btn" aria-pressed="${color === selectedColor}" data-color="${color}" data-testid="color-${color.replace(/\s+/g, '-')}">
-                ${color}
-            </button>
+            <button type="button" class="btn ${color === selectedColor ? 'btn--primary' : 'btn--outline'} color-btn" aria-pressed="${color === selectedColor}" data-color="${color}" data-testid="color-${color.replace(/\s+/g, '-')}">${color}</button>
         `).join('');
 
         this.container.innerHTML = `
@@ -73,9 +69,7 @@ class ProductPage {
                 <h1 style="margin: var(--spacing-sm) 0; font-size: var(--font-size-xxl);" data-testid="product-detail-title">${product.title}</h1>
                 <p style="color: var(--color-text-light); margin-bottom: var(--spacing-lg);" data-testid="product-detail-desc">${product.description}</p>
                 
-                <div style="font-size: 2rem; font-weight: bold; color: var(--color-primary); margin-bottom: var(--spacing-lg);" data-testid="product-detail-price">
-                    ${format.currency(getProductPrice(product, selectedSize))}
-                </div>
+                <div style="font-size: 2rem; font-weight: bold; color: var(--color-primary); margin-bottom: var(--spacing-lg);" data-testid="product-detail-price">${format.currency(getProductPrice(product, selectedSize))}</div>
 
                 <div style="margin-bottom: var(--spacing-md);">
                     <h4 style="margin-bottom: var(--spacing-sm);" data-testid="product-sizes-title">Tamanho</h4>
@@ -91,12 +85,8 @@ class ProductPage {
                     </div>
                 </div>
 
-                <button id="add-to-cart-btn" class="btn btn--primary" style="width: 100%; padding: var(--spacing-md); font-size: var(--font-size-lg);" data-testid="add-to-cart-btn">
-                    Adicionar ao Carrinho
-                </button>
-                <div id="add-to-cart-feedback" data-testid="add-to-cart-feedback" style="display: none; color: var(--color-success); margin-top: var(--spacing-sm); font-weight: bold; text-align: center;">
-                    Produto adicionado!
-                </div>
+                <button id="add-to-cart-btn" class="btn btn--primary" style="width: 100%; padding: var(--spacing-md); font-size: var(--font-size-lg);" data-testid="add-to-cart-btn">Adicionar ao Carrinho</button>
+                <div id="add-to-cart-feedback" data-testid="add-to-cart-feedback" style="display: none; color: var(--color-success); margin-top: var(--spacing-sm); font-weight: bold; text-align: center;">Produto adicionado!</div>
                 <div id="product-unavailable-warning" data-testid="product-unavailable-warning" role="alert" style="display: none; color: var(--color-error); margin-top: var(--spacing-sm); text-align: center;"></div>
             </div>
         `;
