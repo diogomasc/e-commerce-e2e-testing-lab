@@ -19,9 +19,7 @@
     <header class="header" id="main-header" data-testid="main-header"></header>
 
     <main id="main-content" data-testid="main-content">
-      <h1 data-testid="profile-title" style="margin-bottom: var(--spacing-lg)">
-        Meu Perfil
-      </h1>
+      <h1 data-testid="profile-title" style="margin-bottom: var(--spacing-lg)">Meu Perfil</h1>
 
       <div
         class="grid grid--cols-2"
@@ -42,17 +40,9 @@
               border-bottom: 1px solid var(--color-border);
               padding-bottom: var(--spacing-sm);
             "
-          >
-            Meus Dados
-          </h3>
-          <p>
-            <strong data-testid="profile-name-label">Nome:</strong>
-            <span id="profile-name" data-testid="profile-name"></span>
-          </p>
-          <p style="margin-top: var(--spacing-xs)">
-            <strong data-testid="profile-email-label">E-mail:</strong>
-            <span id="profile-email" data-testid="profile-email"></span>
-          </p>
+          >Meus Dados</h3>
+          <p><strong data-testid="profile-name-label">Nome:</strong> <span id="profile-name" data-testid="profile-name"></span></p>
+          <p style="margin-top: var(--spacing-xs)"><strong data-testid="profile-email-label">E-mail:</strong> <span id="profile-email" data-testid="profile-email"></span></p>
         </aside>
 
         <section class="card" style="padding: var(--spacing-lg)">
@@ -66,9 +56,7 @@
               padding-bottom: var(--spacing-sm);
             "
           >
-            <h3 data-testid="profile-address-title" style="margin: 0">
-              Meu Endereço
-            </h3>
+            <h3 data-testid="profile-address-title" style="margin: 0">Meu Endereço</h3>
             <button
               id="profile-address-edit-btn"
               class="btn btn--outline"
@@ -77,18 +65,14 @@
                 font-size: var(--font-size-sm);
               "
               data-testid="profile-address-edit-btn"
-            >
-              Editar
-            </button>
+            >Editar</button>
           </div>
 
           <div id="profile-address-view" data-testid="profile-address-view">
             <p
               data-testid="profile-address-empty"
               style="color: var(--color-text-light); display: none"
-            >
-              Você ainda não cadastrou um endereço.
-            </p>
+            >Você ainda não cadastrou um endereço.</p>
             <div
               id="profile-address-details"
               style="
@@ -97,38 +81,26 @@
                 gap: var(--spacing-xs);
               "
             >
-              <p>
-                <strong data-testid="profile-address-cep-label">CEP:</strong>
-                <span
+              <p><strong data-testid="profile-address-cep-label">CEP:</strong> <span
                   id="view-address-cep"
                   data-testid="view-address-cep"
-                ></span>
-              </p>
-              <p>
-                <strong data-testid="profile-address-street-label">Rua:</strong>
-                <span
+                ></span></p>
+              <p><strong data-testid="profile-address-street-label">Rua:</strong> <span
                   id="view-address-street"
                   data-testid="view-address-street"
-                ></span>
-              </p>
-              <p>
-                <strong data-testid="profile-address-city-state-label"
+                ></span></p>
+              <p><strong data-testid="profile-address-city-state-label"
                   >Cidade/Estado:</strong
-                >
-                <span
+                > <span
                   id="view-address-city-state"
                   data-testid="view-address-city-state"
-                ></span>
-              </p>
-              <p id="view-address-complement-wrapper">
-                <strong data-testid="profile-address-complement-label"
+                ></span></p>
+              <p id="view-address-complement-wrapper"><strong data-testid="profile-address-complement-label"
                   >Complemento:</strong
-                >
-                <span
+                > <span
                   id="view-address-complement"
                   data-testid="view-address-complement"
-                ></span>
-              </p>
+                ></span></p>
             </div>
           </div>
 
@@ -240,17 +212,13 @@
                 id="profile-address-cancel-btn"
                 class="btn btn--outline"
                 data-testid="profile-address-cancel-btn"
-              >
-                Cancelar
-              </button>
+              >Cancelar</button>
               <button
                 type="submit"
                 id="profile-address-save-btn"
                 class="btn btn--primary"
                 data-testid="profile-address-save-btn"
-              >
-                Salvar
-              </button>
+              >Salvar</button>
             </div>
           </form>
         </section>
@@ -266,9 +234,7 @@
               border-bottom: 1px solid var(--color-border);
               padding-bottom: var(--spacing-sm);
             "
-          >
-            Histórico de Compras
-          </h3>
+          >Histórico de Compras</h3>
           <div id="profile-orders-list" data-testid="profile-orders-list">
             <!-- Pedidos injetados pelo profile.js -->
           </div>
