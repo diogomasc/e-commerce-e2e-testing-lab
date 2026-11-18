@@ -108,6 +108,7 @@
             id="profile-address-form"
             style="display: none"
             data-testid="profile-address-form"
+            novalidate
           >
             <div
               class="grid grid--cols-2"
@@ -125,10 +126,12 @@
                   id="address-cep"
                   class="form-control"
                   data-testid="address-cep"
+                  data-required-message="CEP é obrigatório"
                   placeholder="41820-021"
                   maxlength="9"
                   required
                 />
+                <span class="form-error" id="address-cep-error" data-testid="address-cep-error">CEP é obrigatório</span>
               </div>
               <div class="form-group">
                 <label
@@ -142,9 +145,11 @@
                   id="address-street"
                   class="form-control"
                   data-testid="address-street"
+                  data-required-message="Rua é obrigatória"
                   placeholder="Avenida Tancredo Neves"
                   required
                 />
+                <span class="form-error" id="address-street-error" data-testid="address-street-error">Rua é obrigatória</span>
               </div>
             </div>
             <div
@@ -163,9 +168,11 @@
                   id="address-city"
                   class="form-control"
                   data-testid="address-city"
+                  data-required-message="Cidade é obrigatória"
                   placeholder="Salvador"
                   required
                 />
+                <span class="form-error" id="address-city-error" data-testid="address-city-error">Cidade é obrigatória</span>
               </div>
               <div class="form-group">
                 <label
@@ -179,10 +186,12 @@
                   id="address-state"
                   class="form-control"
                   data-testid="address-state"
+                  data-required-message="Estado é obrigatório"
                   maxlength="2"
                   placeholder="BA"
                   required
                 />
+                <span class="form-error" id="address-state-error" data-testid="address-state-error">Estado é obrigatório</span>
               </div>
             </div>
             <div class="form-group" style="margin-bottom: var(--spacing-md)">

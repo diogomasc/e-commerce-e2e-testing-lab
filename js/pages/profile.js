@@ -1,4 +1,5 @@
 import { authService } from '../services/auth.service.js';
+import { validateNativeFields } from '../utils/form-validation.js';
 import { orderService } from '../services/order.service.js';
 import { applyMask, masks } from '../utils/masks.js';
 import { validation } from '../utils/validation.js';
@@ -113,9 +114,22 @@ class ProfilePage {
         if (this.addressForm) {
             this.addressForm.addEventListener('submit', (e) => {
                 e.preventDefault();
+                this.addressForm.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
+                this.addressForm.querySelectorAll('.form-error').forEach(el => el.style.display = 'none');
+                if (!validateNativeFields(this.addressForm, (field, message) => {
+                    this.showAddressError(field.id, message);
+                })) return;
                 this.saveAddress();
             });
         }
+    }
+
+    showAddressError(inputId, message) {
+        const input = document.getElementById(inputId);
+        const error = document.getElementById(`${inputId}-error`);
+        input.classList.add('is-invalid');
+        error.textContent = message;
+        error.style.display = 'block';
     }
 
     saveAddress() {
@@ -128,7 +142,7 @@ class ProfilePage {
         };
 
         if (!validation.isValidCEP(addressData.cep)) {
-            alert("CEP inválido");
+            this.showAddressError('address-cep', 'CEP inválido');
             return;
         }
 
