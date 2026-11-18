@@ -70,13 +70,14 @@
                     id="checkout-firstname"
                     class="form-control"
                     data-testid="checkout-firstname"
+                    data-required-message="Nome é obrigatório"
                     placeholder="Primeiro nome"
                     required
                   />
                   <span
                     class="form-error"
                     data-testid="checkout-firstname-error"
-                    >Campo obrigatório</span
+                    >Nome é obrigatório</span
                   >
                 </div>
                 <div class="form-group">
@@ -91,11 +92,12 @@
                     id="checkout-lastname"
                     class="form-control"
                     data-testid="checkout-lastname"
+                    data-required-message="Sobrenome é obrigatório"
                     placeholder="Sobrenome"
                     required
                   />
                   <span class="form-error" data-testid="checkout-lastname-error"
-                    >Campo obrigatório</span
+                    >Sobrenome é obrigatório</span
                   >
                 </div>
               </div>
@@ -112,6 +114,7 @@
                     id="checkout-email"
                     class="form-control"
                     data-testid="checkout-email"
+                    data-required-message="E-mail é obrigatório"
                     placeholder="seu@email.com.br"
                     required
                   />
@@ -131,6 +134,7 @@
                     id="checkout-cpf"
                     class="form-control"
                     data-testid="checkout-cpf"
+                    data-required-message="CPF é obrigatório"
                     placeholder="000.000.000-00"
                     maxlength="14"
                     required
@@ -179,11 +183,12 @@
                     id="checkout-cep"
                     class="form-control"
                     data-testid="checkout-cep"
+                    data-required-message="CEP é obrigatório"
                     placeholder="00000-000"
                     required
                   />
                   <span class="form-error" data-testid="checkout-cep-error"
-                    >CEP obrigatório</span
+                    >CEP é obrigatório</span
                   >
                 </div>
                 <div class="form-group">
@@ -198,6 +203,7 @@
                     id="checkout-address"
                     class="form-control"
                     data-testid="checkout-address"
+                    data-required-message="Rua é obrigatória"
                     placeholder="Av/Rua, Número, Bairro"
                     required
                   />
@@ -216,6 +222,7 @@
                     id="checkout-city"
                     class="form-control"
                     data-testid="checkout-city"
+                    data-required-message="Cidade é obrigatória"
                     placeholder="Sua cidade"
                     required
                   />
@@ -232,6 +239,7 @@
                     id="checkout-state"
                     class="form-control"
                     data-testid="checkout-state"
+                    data-required-message="Estado é obrigatório"
                     maxlength="2"
                     placeholder="Ex: SP"
                     required
@@ -271,6 +279,7 @@
                   id="checkout-card-name"
                   class="form-control"
                   data-testid="checkout-card-name"
+                  data-required-message="Nome no cartão é obrigatório"
                   placeholder="Nome impresso no cartão"
                   required
                 />
@@ -287,6 +296,7 @@
                   id="checkout-card-number"
                   class="form-control"
                   data-testid="checkout-card-number"
+                  data-required-message="Número do cartão é obrigatório"
                   placeholder="0000 0000 0000 0000"
                   maxlength="19"
                   required
@@ -305,6 +315,7 @@
                     id="checkout-card-expiry"
                     class="form-control"
                     data-testid="checkout-card-expiry"
+                    data-required-message="Validade do cartão é obrigatória"
                     placeholder="MM/AA"
                     maxlength="5"
                     required
@@ -322,6 +333,7 @@
                     id="checkout-card-cvv"
                     class="form-control"
                     data-testid="checkout-card-cvv"
+                    data-required-message="CVV é obrigatório"
                     placeholder="123"
                     maxlength="3"
                     required

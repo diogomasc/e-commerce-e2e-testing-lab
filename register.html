@@ -42,6 +42,7 @@
                 id="register-firstname"
                 class="form-control"
                 data-testid="register-firstname"
+                data-required-message="Nome é obrigatório"
                 placeholder="Ex: Lucas"
                 minlength="2"
                 maxlength="30"
@@ -51,7 +52,7 @@
                 class="form-error"
                 id="register-firstname-error"
                 data-testid="register-firstname-error"
-                >Mínimo 2 caracteres</span
+                >Nome deve ter no mínimo 2 caracteres</span
               >
             </div>
             <div class="form-group">
@@ -66,6 +67,7 @@
                 id="register-lastname"
                 class="form-control"
                 data-testid="register-lastname"
+                data-required-message="Sobrenome é obrigatório"
                 minlength="2"
                 maxlength="30"
                 placeholder="Ex: Silva Matos"
@@ -75,7 +77,7 @@
                 class="form-error"
                 id="register-lastname-error"
                 data-testid="register-lastname-error"
-                >Mínimo 2 caracteres</span
+                >Sobrenome deve ter no mínimo 2 caracteres</span
               >
             </div>
           </div>
@@ -91,6 +93,7 @@
               id="register-email"
               class="form-control"
               data-testid="register-email"
+              data-required-message="E-mail é obrigatório"
               placeholder="seu@email.com.br"
               required
             />
@@ -113,6 +116,7 @@
               id="register-password"
               class="form-control"
               data-testid="register-password"
+              data-required-message="Senha é obrigatória"
               placeholder="Ex: 123456"
               required
             />
@@ -135,6 +139,7 @@
               id="register-confirm-password"
               class="form-control"
               data-testid="register-confirm-password"
+              data-required-message="Confirmação de senha é obrigatória"
               placeholder="Ex: 123456"
               required
             />

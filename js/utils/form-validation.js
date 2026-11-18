@@ -13,11 +13,11 @@ export function validateNativeFields(form, showError, {
         isValid = false;
         let message = 'Campo inválido';
         if (field.validity.valueMissing) {
-            message = 'Campo obrigatório';
+            message = field.dataset.requiredMessage || 'Campo obrigatório';
         } else if (field.validity.typeMismatch && field.type === 'email') {
             message = emailMessage;
         } else if (reportTooShort && field.validity.tooShort) {
-            message = `Mínimo de ${field.minLength} caracteres`;
+            message = `${field.labels[0].textContent.trim()} deve ter no mínimo ${field.minLength} caracteres`;
         }
         showError(field, message);
     });

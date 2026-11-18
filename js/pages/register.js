@@ -48,20 +48,20 @@ class RegisterPage {
 
             if (!document.getElementById('register-firstname').classList.contains('is-invalid')) {
                 if (!validation.isMinLength(firstname, 2) || !validation.isMaxLength(firstname, 50)) {
-                    this.showError('register-firstname', 'Deve ter entre 2 e 50 caracteres');
+                    this.showError('register-firstname', 'Nome deve ter entre 2 e 50 caracteres');
                     hasError = true;
                 } else if (!validation.hasNoSpecialCharacters(firstname)) {
-                    this.showError('register-firstname', 'Apenas letras são permitidas');
+                    this.showError('register-firstname', 'Nome deve conter apenas letras');
                     hasError = true;
                 }
             }
 
             if (!document.getElementById('register-lastname').classList.contains('is-invalid')) {
                 if (!validation.isMinLength(lastname, 2) || !validation.isMaxLength(lastname, 200)) {
-                    this.showError('register-lastname', 'Deve ter entre 2 e 200 caracteres');
+                    this.showError('register-lastname', 'Sobrenome deve ter entre 2 e 200 caracteres');
                     hasError = true;
                 } else if (!validation.hasNoSpecialCharacters(lastname)) {
-                    this.showError('register-lastname', 'Apenas letras são permitidas');
+                    this.showError('register-lastname', 'Sobrenome deve conter apenas letras');
                     hasError = true;
                 }
             }
@@ -72,7 +72,7 @@ class RegisterPage {
             }
 
             if (!document.getElementById('register-password').classList.contains('is-invalid') && !validation.isMinLength(password, 6)) {
-                this.showError('register-password', 'Mínimo 6 caracteres');
+                this.showError('register-password', 'Senha deve ter no mínimo 6 caracteres');
                 hasError = true;
             }
 

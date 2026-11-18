@@ -103,22 +103,22 @@ class CheckoutPage {
         const expiry = document.getElementById('checkout-card-expiry');
         const cvv = document.getElementById('checkout-card-cvv');
 
-        if (!validation.isEmail(email.value)) {
+        if (!email.validity.valueMissing && !validation.isEmail(email.value)) {
             this.showError('checkout-email', 'E-mail inválido. Formato esperado: email@dominio.com');
             isValid = false;
         }
 
-        if (!validation.isValidCPF(cpf.value)) {
+        if (!cpf.validity.valueMissing && !validation.isValidCPF(cpf.value)) {
             this.showError('checkout-cpf', 'CPF inválido');
             isValid = false;
         }
 
-        if (!validation.isValidExpiry(expiry.value)) {
-            this.showError('checkout-card-expiry', 'Data inválida. Use MM/AA');
+        if (!expiry.validity.valueMissing && !validation.isValidExpiry(expiry.value)) {
+            this.showError('checkout-card-expiry', 'Validade do cartão inválida. Use MM/AA');
             isValid = false;
         }
 
-        if (!validation.isValidCVV(cvv.value)) {
+        if (!cvv.validity.valueMissing && !validation.isValidCVV(cvv.value)) {
             this.showError('checkout-card-cvv', 'CVV inválido');
             isValid = false;
         }
