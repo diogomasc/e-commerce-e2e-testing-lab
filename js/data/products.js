@@ -34,8 +34,7 @@ export const products = [
         unavailableVariants: [
             { size: "38", color: "Azul Escuro" },
             { size: "40", color: "Azul Escuro" }
-        ],
-        allowUnavailablePurchase: true // Bug intencional: avisa, mas permite comprar.
+        ]
     },
     {
         id: "prod-003",

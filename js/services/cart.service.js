@@ -1,6 +1,6 @@
 import { storage, CONSTANTS } from '../utils/storage.js';
 import { findCoupon, isCouponEligible, getCouponRequirementMessage, appliesDiscountToTotal } from '../domain/coupon-rules.js';
-import { getVariantAvailability } from '../domain/product-availability.js';
+import { getVariantUnavailableMessage } from '../domain/product-availability.js';
 import { products } from '../data/products.js';
 import { getProductImages } from '../domain/product-images.js';
 import { getProductPrice } from '../domain/product-pricing.js';
@@ -32,11 +32,6 @@ class CartService {
         
         if (!product) return;
 
-        const availability = getVariantAvailability(product, size, color);
-        if (!availability.canPurchase) {
-            return { success: false, message: availability.message };
-        }
-
         const existingItemIndex = cart.items.findIndex(
             item => item.productId === productId && item.size === size && item.color === color
         );
@@ -57,7 +52,8 @@ class CartService {
 
         this.validateCoupon(cart);
         this.saveCart(cart);
-        return { success: true, message: availability.message };
+        // Bug intencional para E2E: a variante indisponível entra no carrinho mesmo com o aviso.
+        return { success: true, message: getVariantUnavailableMessage(product, size, color) };
     }
 
     updateQuantity(productId, size, color, quantity) {

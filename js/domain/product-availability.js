@@ -4,11 +4,8 @@ export function isVariantUnavailable(product, size, color) {
     ) || false;
 }
 
-export function getVariantAvailability(product, size, color) {
-    const unavailable = isVariantUnavailable(product, size, color);
-    return {
-        // A exceção de compra é intencional e faz parte do laboratório.
-        canPurchase: !unavailable || !!product.allowUnavailablePurchase,
-        message: unavailable ? 'O item, tamanho ou cor desejado encontra-se indisponível.' : null
-    };
+export function getVariantUnavailableMessage(product, size, color) {
+    return isVariantUnavailable(product, size, color)
+        ? 'O item, tamanho ou cor desejado encontra-se indisponível.'
+        : null;
 }
